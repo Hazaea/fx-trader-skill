@@ -1,5 +1,7 @@
 # fx-trader-skill
 
+This development branch adds [policy-event analysis with a reproducible EUR/USD replay](skills/fx-macro/SKILL.md) and [web sentiment research](skills/fx-sentiment/SKILL.md) to the nine original skills below. Both can contribute to a single market brief. Run the example without MT5.
+
 > **9 AI Agent Skills for Forex, Gold (XAUUSD) & Oil Day Trading**
 > Read-only MetaTrader 5 integration · Session-aware · Zero order execution
 

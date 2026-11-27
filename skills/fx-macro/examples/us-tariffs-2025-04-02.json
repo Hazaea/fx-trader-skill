@@ -1,0 +1,15 @@
+{
+  "id": "us-tariffs-2025-04-02",
+  "kind": "policy_action",
+  "issuer": "US President",
+  "instrument": "USDJPY",
+  "release": {
+    "available_at": "2025-04-03T04:00:00Z",
+    "time_precision": "date",
+    "stage": "signed",
+    "effective_date": "2025-04-05",
+    "summary": "The April 2 order scheduled a baseline additional 10 percent import duty from April 5, with exceptions and a separate schedule for country-specific rates.",
+    "source": "https://www.whitehouse.gov/presidential-actions/2025/04/regulating-imports-with-a-reciprocal-tariff-to-rectify-trade-practices-that-contribute-to-large-and-persistent-annual-united-states-goods-trade-deficits/"
+  },
+  "sentiment": []
+}

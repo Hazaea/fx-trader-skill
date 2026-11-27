@@ -21,6 +21,8 @@ Look for the dominant explanation, the best supported competing explanation, and
 
 ## Report or propose a trade idea
 
+When a narrative relies on a policy announcement, pass the dated source, thesis and horizon to [fx-macro](../fx-macro/SKILL.md). Use the returned decision, pre-release baseline and observed reaction in the same answer to the user's market question.
+
 For a sentiment request return the direction, disagreement, horizon, window, coverage and linked evidence in the user's language. For an idea request, a thesis may originate in the web research itself. State the proposed direction or decision to wait, why the evidence supports it, the strongest objection, what would activate or invalidate it, and its time horizon. Choose the relevant setup family, such as continuation after a pullback, range rejection, breakout and retest, or repricing after a catalyst. These are hypotheses to assess, not mandatory successive stages.
 
 Where the argument depends on price behavior, identify the matching instrument and timestamp from a suitable market source. Express unverified numerical levels as attributed claims, or give an observable condition without inventing levels. A crowded narrative alone cannot establish that price will reverse. If the scale of disagreement changes the decision, show the competing scenario. If source access is sparse, disclose precisely what the available sample supports.

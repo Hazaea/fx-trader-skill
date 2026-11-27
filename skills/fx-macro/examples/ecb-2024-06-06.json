@@ -1,0 +1,27 @@
+{
+  "id": "ecb-2024-06-06",
+  "kind": "rate_decision",
+  "issuer": "ECB",
+  "instrument": "EURUSD",
+  "scheduled_at": "2024-06-06T12:15:00Z",
+  "schedule_source": "https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html",
+  "expectation": {
+    "available_at": "2024-06-05T00:00:00Z",
+    "basis": "market_pricing_report",
+    "precision": "approximate",
+    "expected_change_bp": -25,
+    "measure": "deposit facility rate",
+    "source": "https://think.ing.com/articles/ecb-cheat-sheet-start-and-stop/"
+  },
+  "release": {
+    "time_precision": "minute",
+    "available_at": "2024-06-06T12:15:00Z",
+    "measure": "deposit facility rate",
+    "previous_pct": "4.00",
+    "announced_pct": "3.75",
+    "effective_date": "2024-06-12",
+    "guidance": "Future decisions depend on incoming data. The Council gave no commitment on the pace of further cuts.",
+    "source": "https://www.ecb.europa.eu/press/pr/date/2024/html/ecb.mp240606~2148ecdb3c.en.html"
+  },
+  "sentiment": []
+}

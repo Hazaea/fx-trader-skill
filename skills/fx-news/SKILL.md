@@ -20,5 +20,6 @@ python "C:/Users/محمد علي/.gemini/config/plugins/fx-trader-skill/skills/f
 ```
 
 ## Rules
+- If a central-bank or policy headline matters for the user's instrument, use [fx-macro](../fx-macro/SKILL.md) to check the original decision and its surprise, then include its implications in this same market brief.
 - Headlines are leads, not trading signals. Always verify high-impact scheduled events (FOMC, CPI, NFP, OPEC meetings) before entering near a release.
 - Deduplicates shown headlines in `fx_trader/state/news.json`.
